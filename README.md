@@ -89,7 +89,7 @@ This project is currently **~70% complete**.
 
 1️. Clone the repository
 
-git clone https://github.com/sureshkushwaha123/Split-Bill.git
+git clone https://github.com/Tanishkanayak/Splitbill.git
 cd splitbill
 
 2.Install dependencies
@@ -97,3 +97,4 @@ npm install
 
 3.Run the development server
 npm run dev
+
